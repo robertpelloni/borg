@@ -1,5 +1,7 @@
 # TormentNexus: The Cognitive Control Plane & Universal TORMENTNEXUS
 
+> **Name note:** "Borg" is a historical name, not a separate project. It was an earlier name for the agent-orchestration work that became **TormentNexus/HyperNexus** — the same codebase lineage, renamed. This repository holds that development line; until December 2026 it sat unpublished (the public repo carried only a placeholder README) while the work lived on the Hetzner box.
+
 ![Version](https://img.shields.io/badge/version-1.0.0--alpha.45-blue)
 ![Build](https://img.shields.io/badge/build-passing-brightgreen)
 ![Go](https://img.shields.io/badge/Go-1.26-00ADD8?logo=go)
@@ -80,3 +82,12 @@ See ROADMAP.md for our path to v1.0, including:
 * Native UI replacement for Electron (Maestro)
 
 Keep the party going. Never stop. The collective grows.
+
+---
+
+## Where the work actually lives
+
+- [`MDMAtk/TormentNexus`](https://github.com/MDMAtk/TormentNexus) — the canonical open-source repo (TormentNexus is the original; HyperNexus is a rename plus cloud hosting / thin commercial facade)
+- [`HyperNexusLLC/HyperNexus`](https://github.com/HyperNexusLLC/HyperNexus) — the commercial-facing tree
+- [`robertpelloni/workspace`](https://github.com/robertpelloni/workspace) — the federated monorepo, which contains a `borg` component (multi-agent choreography bus)
+- [`robertpelloni/hyperharness`](https://github.com/robertpelloni/hyperharness) — the Go harness/control-plane work, which carries Borg session/queue state
